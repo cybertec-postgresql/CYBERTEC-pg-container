@@ -188,6 +188,6 @@ ENV LD_PRELOAD=/usr/lib64/libnss_wrapper.so \
     NSS_WRAPPER_PASSWD=/tmp/nss_wrapper/passwd \
     NSS_WRAPPER_GROUP=/tmp/nss_wrapper/group 
 
-USER postgres
+USER 26
 
 CMD ["/bin/sh", "/launch.sh", "init"]

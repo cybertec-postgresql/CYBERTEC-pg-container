@@ -21,6 +21,7 @@ RUN ${PACKAGER} -y install --nodocs  \
 		zstd \
 		libicu \
 		dumb-init \
+		libssh2 \
 		jq \
 	&& ${PACKAGER} -y clean all;
 

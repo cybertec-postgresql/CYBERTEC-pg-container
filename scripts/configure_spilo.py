@@ -832,8 +832,8 @@ def get_dcs_config(config, placeholders):
         config['kubernetes']['labels'] = kubernetes_labels
 
         # Patroni 4 compatibility
-        config['kubernetes']['leader_label_value'] = 'master'
-        config['kubernetes']['standby_leader_label_value'] = 'master'
+        config['kubernetes']['leader_label_value'] = 'primary'
+        config['kubernetes']['standby_leader_label_value'] = 'primary'
 
         if not config['kubernetes'].pop('use_configmaps'):
             config['kubernetes'].update({'use_endpoints': True,
